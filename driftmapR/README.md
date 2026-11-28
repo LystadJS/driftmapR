@@ -5,7 +5,7 @@ data with PCA or classical MDS, align 2-D maps, inspect transformations, measure
 relative entity movement, and match supplied cluster identities through time. The API is a
 prototype contract, not yet a stable v0.1 release.
 
-See the [complete command guide](../documentation/PACKAGE_GUIDE.md), [runnable tour](../documentation/package-tour.R), and [2026-10-28 verification evidence](../validation/2026-10-28/package-api/README.md) for current API usage and executed QA.
+The command guide covers all ten public functions. The November audit records the consolidated source, package checks, and completed S07-R1 study. The study sections below describe the package at earlier milestones. [Command guide](https://github.com/LystadJS/driftmapR/blob/main/documentation/PACKAGE_GUIDE.md) · [Runnable tour](https://github.com/LystadJS/driftmapR/blob/main/documentation/package-tour.R) · [Consolidation audit](https://github.com/LystadJS/driftmapR/blob/main/validation/2026-11-28/README.md)
 
 ## Why align repeated maps?
 
@@ -259,8 +259,8 @@ testthat::test_local("driftmapR")
 
 ```sh
 R CMD build driftmapR
-R CMD check --no-manual driftmapR_0.0.7.9000.tar.gz
-R CMD INSTALL driftmapR_0.0.7.9000.tar.gz
+R CMD check driftmapR_0.0.8.9000.tar.gz
+R CMD INSTALL driftmapR_0.0.8.9000.tar.gz
 Rscript driftmapR/data-raw/simulate-prototype.R simulation-output
 Rscript driftmapR/data-raw/simulate-clusters.R cluster-simulation-output
 Rscript driftmapR/data-raw/simulate-embeddings.R embedding-simulation-output
@@ -270,7 +270,7 @@ Rscript driftmapR/data-raw/simulate-bootstrap.R bootstrap-simulation-output
 HTML vignette building requires Pandoc. The packaged manual pages do not.
 The `.github/workflows` check configuration targets Linux, Windows, and macOS
 using [r-lib's standard actions](https://github.com/r-lib/actions/tree/v2/examples).
-The public repository and CI are available at https://github.com/LystadJS/draftmapR. Consult the current Actions results for remote platform status.
+Hosted checks run on each supported platform. [GitHub Actions](https://github.com/LystadJS/driftmapR/actions/workflows/R-CMD-check.yaml)
 `DESCRIPTION` deliberately uses a marked prototype maintainer placeholder;
 replace it with verified author/maintainer details before public release.
 
@@ -387,7 +387,7 @@ region. See `inst/validation/calibration-study-04.md` for covariance diagnostics
 movement controls, full failure accounting, and numerical validation. The
 confidence-region release gate remains closed pending broader robustness.
 
-## Study 05 design freeze: robustness evaluation pending
+## Historical Study 05 design freeze
 
 The next robustness design reserves **31 cells, 1,640 panels, and 326,360
 bootstrap draws** across retention-boundary eigengaps, three anchor-change

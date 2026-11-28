@@ -2,7 +2,7 @@
 
 Development R package **0.0.8.9000** for aligning repeated two-dimensional maps, measuring relative movement, matching supplied cluster labels, and paired-measurement-unit bootstrap refits.
 
-The package source is in [driftmapR/](driftmapR/). The repository is named `draftmapR`; the R package is named `driftmapR`.
+The canonical package source is in [driftmapR/](driftmapR/). The repository and R package both use the name `driftmapR`. The [November 28 consolidation audit](validation/2026-11-28/README.md) records how the GitHub source, local checkout, and T7 Shield preservation copy were reconciled.
 
 ## Use the package
 
@@ -19,12 +19,12 @@ Read the [complete command guide](documentation/PACKAGE_GUIDE.md) for all 10 pub
 
 ## Verified engineering status
 
-On 2026-10-28, native Windows R 4.5.3 passed **2,619 expectations in 147 test blocks**, with no failures, errors, warnings or skips. All nine executable manual-example topics and an installed-package tour covering every export and S3 method passed. A 100-case coordinate-invariance experiment passed. A fresh `R CMD check --as-cran --no-manual`, including vignette rebuilding, returned **0 errors, 0 warnings, 1 NOTE** for prototype maintainer/new-submission/version metadata. The PDF manual was not built.
+On November 28, 2026, **2,619 expectations in 147 test blocks** passed on Windows R 4.5.3. All nine executable help topics passed. The installed-package tour exercised all ten exports and three S3 methods, including 100 coordinate-invariance checks.
 
-See [verification evidence and reproduction instructions](validation/2026-10-28/package-api/README.md). These checks do not establish calibrated inferential coverage or CRAN readiness. Bootstrap summaries remain descriptive.
+The full `R CMD check --as-cran` built the PDF manual, checked the HTML manual and rebuilt all four vignettes. Its single NOTE concerns the prototype maintainer, new submission and development version. Bootstrap summaries remain descriptive. [Package check log](validation/2026-11-28/00check.log)
 
 ## Recovery and scientific evidence
 
-Recovery provenance and dated operational evidence remain in [recovery/](recovery/). Consult the latest dated completion and preservation records rather than treating earlier partial-checkpoint counts as current execution status. Historical documents remain historical evidence; this API verification did not rerun the frozen scientific study or alter recovery payloads.
+The frozen S07-R1 study completed **6,480 panels and 1,313,520 draws** and passed its independent execution audit. The next scientific task is to review the coverage and delivery results together and document which claims they support. [Completion evidence](validation/2026-10-26/final-completion/progress.md) · [Prioritized next steps](validation/2026-11-28/README.md#next-steps)
 
-Git versions package code, recovery scripts, compact evidence, and source identities. Large scientific/runtime archives and preserved payloads remain outside Git. GitHub alone is not a complete scientific-data backup. Conversation exports are not published here.
+Git versions the source, recovery scripts and compact verification records. The consolidated local workspace also holds the checked installable tarball, the verified private study archive and the extracted final analysis. The T7 holds a second copy of the sealed archive. [Preservation and restore record](validation/2026-10-26/restore-rehearsal/completed.md)

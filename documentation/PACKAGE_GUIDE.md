@@ -1,6 +1,6 @@
 # driftmapR: verified command guide
 
-This guide describes the actual **0.0.8.9000** public API: **10 exported functions and three S3 methods**. The repository is named `LystadJS/draftmapR`; the R package and library name are `driftmapR`.
+Version **0.0.8.9000** exports **10 functions and three S3 methods**. The repository is `LystadJS/driftmapR` and the R package name is `driftmapR`. For the latest package checks and study status, see the [November consolidation audit](../validation/2026-11-28/README.md).
 
 The package aligns repeated **two-dimensional** maps, measures movement relative to the alignment reference, matches supplied cluster labels, and performs a specific paired-measurement-unit bootstrap. It remains a development prototype. It does not provide calibrated confidence regions or significance tests.
 
@@ -19,8 +19,8 @@ These checks establish observed engineering behavior on the exercised cases. The
 Clone the repository, then start R in its top-level directory:
 
 ```sh
-git clone https://github.com/LystadJS/draftmapR.git
-cd draftmapR
+git clone https://github.com/LystadJS/driftmapR.git
+cd driftmapR
 ```
 
 ```r
