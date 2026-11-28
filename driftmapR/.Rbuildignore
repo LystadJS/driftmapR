@@ -6,3 +6,4 @@
 ^development$
 ^simulation-output$
 ^validation-output$
+^_pkgdown\.yml$

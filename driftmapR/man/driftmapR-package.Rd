@@ -20,6 +20,14 @@ resampling summaries; calibrated confidence regions, significance tests,
 and cluster fitting/stability are not implemented. Movement
 is relative to the selected alignment entities and coordinate reference.
 }
+\seealso{
+Useful links:
+\itemize{
+  \item \url{https://github.com/LystadJS/driftmapR}
+  \item Report bugs at \url{https://github.com/LystadJS/driftmapR/issues}
+}
+
+}
 \author{
 \strong{Maintainer}: Prototype Maintainer \email{maintainer@example.org}
 

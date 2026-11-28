@@ -133,6 +133,12 @@ check_time <- function(x, name = "time") {
 #' @return The validated object, invisibly; invalid inputs raise informative errors.
 #' @details Alignment requires at least three shared, noncollinear fitting entities
 #'   and a full-rank cross-covariance. A sufficient count alone is not enough.
+#' @examples
+#' triangle <- data.frame(entity = c("a", "b", "c"), time = 1,
+#'                        x = c(0, 3, 0), y = c(0, 0, 4))
+#' shifted <- transform(triangle, time = 2, x = x + 5)
+#' maps <- drift_data(rbind(triangle, shifted), periods = 1:2)
+#' validate_drift_data(maps, check_overlap = TRUE)
 #' @export
 validate_drift_data <- function(object, check_overlap = FALSE,
                                 reference = c("previous", "first"),

@@ -1,0 +1,12 @@
+template:
+  bootstrap: 5
+destination: ../dist/site
+reference:
+  - title: Construct and validate maps
+    contents: [drift_data, validate_drift_data, embed_snapshots]
+  - title: Align maps and measure movement
+    contents: [align_snapshots, measure_drift, distance_to_anchor, plot_drift_map]
+  - title: Match supplied cluster labels
+    contents: [match_clusters]
+  - title: Resample paired measurement units
+    contents: [paired_unit_design, bootstrap_drift]

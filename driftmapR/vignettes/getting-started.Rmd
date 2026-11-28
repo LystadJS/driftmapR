@@ -16,11 +16,11 @@ origin. A map can rotate, reflect, or translate without changing any pairwise
 distance. Subtracting such raw coordinates mixes coordinate artifacts with
 movement. `driftmapR` fits an explicit common frame before calculating changes.
 
-This prototype accepts supplied two-dimensional coordinates. It estimates
-orthogonal Procrustes transformations, measures adjacent-period displacement,
-and draws trajectories. It also matches supplied cluster labels with
-`match_clusters()`; see the cluster-correspondence vignette. It does not yet fit
-PCA or MDS embeddings, quantify bootstrap uncertainty, or support UMAP.
+This offline example starts from supplied coordinates. For repeated features
+or labeled distances, begin with `embed_snapshots()` and follow the same
+alignment and movement steps. The embedding-adapters vignette explains PCA
+and classical MDS. The cluster-correspondence and paired-bootstrap vignettes
+cover label matching and descriptive resampling.
 
 ## Construct an analysis
 

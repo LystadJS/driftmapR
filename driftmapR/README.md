@@ -1,9 +1,9 @@
 # driftmapR
 
-**Executable development prototype, version 0.0.8.9000.** Embed repeated feature
+**Descriptive release candidate, version 0.1.0.** Embed repeated feature
 data with PCA or classical MDS, align 2-D maps, inspect transformations, measure
-relative entity movement, and match supplied cluster identities through time. The API is a
-prototype contract, not yet a stable v0.1 release.
+relative entity movement, and match supplied cluster identities through time.
+Paired-unit bootstrap refits summarize variation under a declared resampling design.
 
 The command guide covers all ten public functions. The November audit records the consolidated source, package checks, and completed S07-R1 study. The study sections below describe the package at earlier milestones. [Command guide](https://github.com/LystadJS/driftmapR/blob/main/documentation/PACKAGE_GUIDE.md) · [Runnable tour](https://github.com/LystadJS/driftmapR/blob/main/documentation/package-tour.R) · [Consolidation audit](https://github.com/LystadJS/driftmapR/blob/main/validation/2026-11-28/README.md)
 
@@ -31,8 +31,8 @@ install.packages("driftmapR", repos = NULL, type = "source")
 library(driftmapR)
 ```
 
-Alternatively install the supplied `driftmapR_0.0.8.9000.tar.gz` using
-`install.packages("driftmapR_0.0.8.9000.tar.gz", repos = NULL, type = "source")`.
+Alternatively install the built `driftmapR_0.1.0.tar.gz` using
+`install.packages("driftmapR_0.1.0.tar.gz", repos = NULL, type = "source")`.
 driftmapR contains no compiled code. Its nonstandard runtime dependencies are
 ggplot2 and clue; clue includes compiled code and depends on the recommended
 cluster package. Other imports ship with R.
@@ -259,8 +259,8 @@ testthat::test_local("driftmapR")
 
 ```sh
 R CMD build driftmapR
-R CMD check driftmapR_0.0.8.9000.tar.gz
-R CMD INSTALL driftmapR_0.0.8.9000.tar.gz
+R CMD check driftmapR_0.1.0.tar.gz
+R CMD INSTALL driftmapR_0.1.0.tar.gz
 Rscript driftmapR/data-raw/simulate-prototype.R simulation-output
 Rscript driftmapR/data-raw/simulate-clusters.R cluster-simulation-output
 Rscript driftmapR/data-raw/simulate-embeddings.R embedding-simulation-output

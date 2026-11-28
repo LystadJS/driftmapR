@@ -1,11 +1,11 @@
 Package: driftmapR
 Title: Align Repeated Coordinate Maps and Measure Relative Movement
-Version: 0.0.8.9000
+Version: 0.1.0
 Authors@R: person("Prototype", "Maintainer", email = "maintainer@example.org",
     role = c("aut", "cre"))
-Description: A development prototype for ingesting repeated two-dimensional
-    coordinate maps, aligning them using orthogonal Procrustes transformations,
-    and measuring reference-relative entity movement. Supports changing entity
+Description: Ingests repeated two-dimensional coordinate maps, aligns them
+    using orthogonal Procrustes transformations,
+    and measures reference-relative entity movement. Supports changing entity
     sets, optional alignment anchors, translation, reflection, rotation, and
     optional isotropic scaling. Provides explicit transformation diagnostics
     and descriptive trajectory plots. Matches supplied cluster identities by
@@ -16,6 +16,8 @@ Description: A development prototype for ingesting repeated two-dimensional
     random streams, explicit failure accounting, and conditional resampling
     summaries. Inferential confidence coverage is not yet calibrated.
 License: MIT + file LICENSE
+URL: https://github.com/LystadJS/driftmapR
+BugReports: https://github.com/LystadJS/driftmapR/issues
 Encoding: UTF-8
 Depends: R (>= 4.1.0)
 Imports:
@@ -35,4 +37,4 @@ Suggests:
 Config/testthat/edition: 3
 VignetteBuilder: knitr
 Roxygen: list(markdown = TRUE)
-Config/roxygen2/version: 8.1.0
+Config/roxygen2/version: 8.1.1

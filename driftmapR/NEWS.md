@@ -1,3 +1,14 @@
+# driftmapR 0.1.0
+
+* Establishes the descriptive interface for supplied coordinates, PCA and
+  classical MDS, pairwise alignment, adjacent-period movement, supplied
+  cluster-label matching, plotting and paired-unit bootstrap refits.
+* Adds an executable overlap-validation example and updates the introductory
+  vignette to cover the supported input paths. The replication project includes
+  UN voting and state climate applications with independent numerical controls.
+* Confidence-region calibration, refitted cluster stability and consensus
+  alignment remain research topics.
+
 # driftmapR 0.0.8.9000
 
 * Added the study05 design freeze: 31 cells and 1,640 reserved panels spanning

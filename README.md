@@ -1,6 +1,6 @@
 # driftmapR
 
-Development R package **0.0.8.9000** for aligning repeated two-dimensional maps, measuring relative movement, matching supplied cluster labels, and paired-measurement-unit bootstrap refits.
+R package **0.1.0 release candidate** for aligning repeated two-dimensional maps, measuring relative movement, matching supplied cluster labels, and paired-measurement-unit bootstrap refits. The public applications use UN voting and NOAA state climate data. [Application protocol](applications/PROTOCOL.md) · [Mathematics reading guide](documentation/MATHEMATICS_READING_GUIDE.md)
 
 The canonical package source is in [driftmapR/](driftmapR/). The repository and R package both use the name `driftmapR`. The [November 28 consolidation audit](validation/2026-11-28/README.md) records how the GitHub source, local checkout, and T7 Shield preservation copy were reconciled.
 

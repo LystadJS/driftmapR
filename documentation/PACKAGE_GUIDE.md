@@ -1,8 +1,8 @@
 # driftmapR: verified command guide
 
-Version **0.0.8.9000** exports **10 functions and three S3 methods**. The repository is `LystadJS/driftmapR` and the R package name is `driftmapR`. For the latest package checks and study status, see the [November consolidation audit](../validation/2026-11-28/README.md).
+The **0.1.0 release candidate** retains the ten exports and three S3 methods verified in the 0.0.8.9000 baseline. The November consolidation audit records that baseline. For the mathematical reasoning and the public application design, see the [mathematics reading guide](MATHEMATICS_READING_GUIDE.md), [application protocol](../applications/PROTOCOL.md), and [baseline audit](../validation/2026-11-28/README.md).
 
-The package aligns repeated **two-dimensional** maps, measures movement relative to the alignment reference, matches supplied cluster labels, and performs a specific paired-measurement-unit bootstrap. It remains a development prototype. It does not provide calibrated confidence regions or significance tests.
+The package aligns repeated **two-dimensional** maps, measures movement relative to the alignment reference, matches supplied cluster labels, and performs paired-measurement-unit bootstrap refits. Its public uncertainty summaries describe the declared resampling design.
 
 ## Verification performed on 2026-10-28
 
